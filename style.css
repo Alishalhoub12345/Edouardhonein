@@ -1,0 +1,116 @@
+@font-face{font-family:'GE Dinar Two Light';
+src:url("fonts/ge_dinar_one_medium.ttf") format("truetype"),
+    url("fonts/ge_dinar_one_medium.svg") format("svg"),
+	url("fonts/ge_dinar_one_medium.eot") format("embedded-opentype"),
+	url("fonts/ge_dinar_one_medium.woff")format("woff")}
+
+/*@font-face{font-family:'GE Dinar Two Light';
+src: url('fonts/ge_dinar_one_medium.eot');
+    src: url('fonts/ge_dinar_one_medium.eot?#iefix') format('embedded-opentype'),
+         url('fonts/ge_dinar_one_medium.woff') format('woff'),
+         url('fonts/ge_dinar_one_medium.ttf') format('truetype'),
+         url('fonts/ge_dinar_one_medium.svg#webfont') format('svg');
+	}*/
+body{
+margin-bottom:0px;
+margin-left:0px;
+margin-right:0px;
+margin-top:0px;
+background-color:#ffffff;
+font-family:'GE Dinar Two Light', Arial;
+direction:rtl;
+
+}
+.footer{
+font-family:'GE Dinar Two Light', Arial;
+background-color:#0400a9;
+color:#ffffff;
+font-size:13px;
+}
+
+.text{
+font-family:'GE Dinar Two Light', Arial;
+color:#0400a9;
+font-size:13px;
+}
+
+.logo{
+color:#FFFFFF; font-size:40px; line-height:36px; font-weight:bold
+}
+
+.top{
+padding-top:37px;
+}
+a.title{
+color:#FFFFFF; font-size:16px; font-weight:bold; border-top-width:1px; padding-top:25px; padding-left:25px;
+  border-top-style:solid;
+  border-top-color:#fff;
+text-decoration:none;
+}
+
+a:hover.title{
+color:#FFFFFF; font-size:16px; font-weight:bold;border-top-width:3px; padding-top:25px; padding-left:25px;
+  border-top-style:solid;
+  border-top-color:#fff;
+text-decoration:none;
+font-weight:bold
+}
+a.title1{
+color:#FFFFFF; font-size:14px; font-weight:bold; border-top-width:0px; padding-top:25px; padding-left:25px;
+  border-top-style:solid;
+  border-top-color:#fff;
+text-decoration:none;
+}
+
+a:hover.title1{
+color:#FFFFFF; font-size:14px; font-weight:bold;border-top-width:0px; padding-top:25px; padding-left:25px;
+  border-top-style:solid;
+  border-top-color:#fff;
+text-decoration:underline;
+font-weight:bold;
+}
+a.page{
+	color:#0400a9; font-size:10px; font-weight:bold; border-top-width:0px; padding-top:25px; padding-left:25px; text-decoration:none;
+}
+a.page:hover{
+	color:#787878; font-size:10px; font-weight:bold; padding-top:25px; padding-left:25px; text-decoration:underline;
+}
+
+a.mouseover{
+font-family:'GE Dinar Two Light', Arial;
+background-color:#0400a9;
+color:#ffffff;
+font-size:13px;
+}
+a.mouseover:hover{
+font-family:'GE Dinar Two Light', Arial;
+background-color:#0400a9;
+color:#787878;
+font-size:13px;
+}
+
+.shadow {
+		-moz-box-shadow: 2px 2px 3px #666666;
+		-webkit-box-shadow: 2px 2px 3px #666666;
+		box-shadow: 2px 2px 3px #666666;
+		
+	}
+	
+	
+.shadow2 {
+		-moz-box-shadow: 0px 0px 10px #000000;
+		-webkit-box-shadow: 0px 0px 10px #000000;
+		box-shadow: 0px 0px 10px #000000;
+		
+	}
+	
+a.mouseoverwhite{
+font-family:'GE Dinar Two Light', Arial;
+color:#0400a9;
+font-size:13px;
+}
+a.mouseoverwhite:hover{
+font-family:'GE Dinar Two Light', Arial;
+color:#787878;
+font-size:13px;
+}

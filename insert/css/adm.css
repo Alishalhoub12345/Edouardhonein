@@ -1,0 +1,158 @@
+body
+{
+	font-family:"futura Lt BT", Helvetica, sans-serif;
+	font-size:12px;
+}
+.firsttitle{
+color:#000000; text-transform:none; font-size:16px;
+}
+.title{
+color:#bbb; font-weight:bold; text-transform:none; font-size:18px;
+
+}
+.title1{
+color:#000000; text-transform:none; font-size:14px; font-weight:bold;
+}
+
+.av{
+color:#880000; text-transform:none; font-size:10px; font-weight:bold;
+}
+a
+{
+	font-size:12px;
+	color:#800;
+	text-decoration:none;
+}
+a:hover
+{
+	 font-size:12px;
+	 color:#800;
+	 text-decoration:underline;
+}
+input,textarea,select{
+font-family:"futura Lt BT", Helvetica, sans-serif;
+font-size:12px;
+	}
+.inputTransparent{
+color:#999999;
+}
+a.menu
+{
+	font-size:14px;
+	color:#333;
+	text-decoration:none;
+}
+a.menu:hover
+{
+	 font-size:14px;
+	 color:#800;
+	 text-decoration:none;
+}
+.choose{
+color:#800;
+}
+.chooseCurrent{
+color:#000000;
+}
+.menu2{
+font-size:11px;
+}
+table.data
+{
+border-width:1px;
+font-size:12px;
+border-style:solid;
+border-color:#cccccc;
+width:750px;
+}
+table.data1
+{
+font-size:12px;
+}
+.dataSmall{
+font-size:10px;
+font-family:"Futura Lt BT", arial;
+
+}
+
+.SubTitles{
+font-size:14px;
+
+}
+
+.data{
+font-size:12px;
+}
+table.left{
+width:160px;
+height:230px;
+background-color:#F4F4F4;
+font-size:12px;
+line-height:16px;
+border-width:1px; 
+border-style:solid; 
+border-color:#CCCCCC
+}
+
+.submit{
+background-color:#880000;
+color:#ffffff;
+}
+.style12{
+font-size:12px;
+}
+
+.story{
+color:#999999;
+font-size:11px;
+font-family:Futura Lt BT,Arial, Helvetica, sans-serif;
+}
+a.story{
+color:#999999;
+font-size:11px;
+font-family:Futura Lt BT,Arial, Helvetica, sans-serif;
+text-decoration:none;
+}
+a.story:hover{
+COLOR: #ae1c1f;
+text-decoration:none;
+font-size:11px;
+font-family:Futura Lt BT,Arial, Helvetica, sans-serif;
+}
+.errmsg{
+COLOR: #ae1c1f;
+text-decoration:none;
+font-size:11px;
+font-family:Futura Lt BT,Arial, Helvetica, sans-serif;
+}
+
+.bigTitle{
+	font-size:20px; 
+	font-family:Futura Lt BT,Arial, Helvetica, sans-serif;
+	color:#000000;
+}
+.tdSep{
+background:#CCCCCC;
+}
+.ffor{
+background:#f4f4f4;
+}
+.texterea{ width:305px;
+height:23px;}
+.addresstexterea{ width:305px;
+height:50px;}
+.select{width:305px;
+height:23px;}
+.inputStyle{width:305px;
+height:23px;}
+.text{ font-size:12px;}
+
+.bordar{
+	border:1px solid #dddddd;
+	cursor:pointer;
+}
+.bordar:hover{
+	border:1px solid #a8a8a8;
+	cursor:pointer;
+}
+
